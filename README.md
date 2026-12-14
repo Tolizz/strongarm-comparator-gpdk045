@@ -90,7 +90,6 @@ As ΔVin shrinks, the delay grows roughly logarithmically, as expected from rege
 ```
 cadence/      Virtuoso cells: initial_version/ = first iteration (schematic, layout, extracted, testbench)
 docs/
-  comparator_report_gr.pdf   full design report (Greek)
   img/                       schematics, layout, DRC/LVS, simulation plots
 ```
 

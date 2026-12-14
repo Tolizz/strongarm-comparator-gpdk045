@@ -3,7 +3,7 @@
 A 10-transistor StrongARM latch comparator, designed, laid out and verified in **Cadence Virtuoso**.
 The flow covers Spectre simulation, full-custom layout, **DRC and LVS clean with PVS**, and post-layout (extracted) simulation.
 
-Built for the *VLSI Systems Design* course at the Aristotle University of Thessaloniki (winter 2026–27) by **Athanasios Bogiatzis** and **Apostolos Paparseniou**.
+Built for the *VLSI Systems Design* course at the Aristotle University of Thessaloniki (winter 2026–27)
 
 **Highlights:**
 
